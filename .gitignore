@@ -1,0 +1,17 @@
+target/
+.mvn/
+.mvnw*
+.DS_Store
+.idea
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+.factorypath
+dependency-reduced-pom.xml
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties

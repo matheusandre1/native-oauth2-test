@@ -1,0 +1,22 @@
+openapi: 3.0.3
+info:
+  title: Test OAuth2 API
+  version: 1.0.0
+paths:
+  /hello:
+    get:
+      operationId: getHello
+      responses:
+        "200":
+          description: Hello response
+      security:
+        - oauth2: []
+components:
+  securitySchemes:
+    oauth2:
+      type: oauth2
+      flows:
+        clientCredentials:
+          authorizationUrl: https://example.com/oauth
+          tokenUrl: https://example.com/oauth/token
+          scopes: {}
